@@ -1,0 +1,5 @@
+project: savantenvs/netlink
+target: netlink-audit
+
+cmds:
+  - cmd: /mayhem/netlink-audit

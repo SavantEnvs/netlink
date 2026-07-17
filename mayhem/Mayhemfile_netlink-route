@@ -1,0 +1,5 @@
+project: savantenvs/netlink
+target: netlink-route
+
+cmds:
+  - cmd: /mayhem/netlink-route
