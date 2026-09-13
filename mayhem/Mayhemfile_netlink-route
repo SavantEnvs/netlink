@@ -1,0 +1,10 @@
+project: savantenvs/netlink
+target: netlink-route-buggy-mhh-run-21
+
+cmds:
+  - cmd: /mayhem/netlink-route
+    libfuzzer: true
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/netlink-route-buggy-mhh-run-21/testsuite
